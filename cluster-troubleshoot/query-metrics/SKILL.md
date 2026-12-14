@@ -1,5 +1,5 @@
 ---
-name: query-thanos
+name: query-metrics
 description: Query OpenShift metrics with PromQL when a current value or time trend would help answer the request.
 ---
 
